@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="description" content="Shivprasad Shinde, Windows Server and VMware administrator. Experience, skills, projects, certifications and contact details.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Shivprasad Shinde – Windows Server &amp; VMware Administrator</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme: light;
+  --bg:#F2F5F8; --surface:#FFFFFF; --ink:#12202D; --muted:#4F5F6E; --line:#D5DDE5;
+  --accent:#1F5FD6; --accent-ink:#FFFFFF;
+  --rack:#16232F; --rack-line:#2B3C4B; --rack-ink:#E8EFF5; --rack-muted:#9DB0C0; --led:#3DDC97;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    color-scheme: dark;
+    --bg:#0D141B; --surface:#141E27; --ink:#E7EEF4; --muted:#9FB0BF; --line:#26343F;
+    --accent:#6FA3FF; --accent-ink:#0D141B; --rack:#0A1016; --rack-line:#22313D;
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme: dark;
+  --bg:#0D141B; --surface:#141E27; --ink:#E7EEF4; --muted:#9FB0BF; --line:#26343F;
+  --accent:#6FA3FF; --accent-ink:#0D141B; --rack:#0A1016; --rack-line:#22313D;
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0; background:var(--bg); color:var(--ink); font-family:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif; font-size:16px; line-height:1.6; -webkit-font-smoothing:antialiased}
+a{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent); outline-offset:3px; border-radius:4px}
+[hidden]{display:none !important}
+.wrap{max-width:1040px; margin:0 auto; padding:0 24px}
+p{margin:0}
+h1{font-size:clamp(2.4rem,6vw,3.9rem); line-height:1.02; letter-spacing:-.03em; font-weight:600; margin:0 0 20px}
+h2.page{font-size:clamp(1.9rem,4vw,2.6rem); line-height:1.1; letter-spacing:-.02em; font-weight:600; margin:0 0 8px}
+h2.sub{font-size:1.3rem; font-weight:600; margin:40px 0 4px}
+.intro{color:var(--muted); max-width:60ch; margin-bottom:28px}
+
+/* Header / nav */
+.top{border-bottom:1px solid var(--line)}
+.top .wrap{display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:8px 24px; padding-top:16px; padding-bottom:16px}
+.brand{font-weight:600; text-decoration:none; color:var(--ink); letter-spacing:-.01em}
+nav ul{list-style:none; margin:0; padding:0; display:flex; flex-wrap:wrap; gap:4px}
+nav a{display:block; padding:6px 12px; border-radius:6px; color:var(--muted); text-decoration:none; font-weight:500}
+nav a:hover{color:var(--ink)}
+nav a[aria-current="page"]{color:var(--accent-ink); background:var(--accent)}
+
+/* Buttons */
+.actions{display:flex; flex-wrap:wrap; gap:12px}
+.btn{display:inline-block; padding:11px 20px; border-radius:6px; font-weight:500; text-decoration:none; border:1.5px solid var(--accent)}
+.btn.primary{background:var(--accent); color:var(--accent-ink)}
+.btn.ghost{color:var(--accent)}
+
+/* Home */
+.hero{display:grid; grid-template-columns:1.15fr 1fr; gap:48px; align-items:center; padding:64px 0 56px}
+.role{font-size:1.25rem; font-weight:500; margin-bottom:12px}
+.lede{color:var(--muted); max-width:46ch; margin-bottom:28px}
+.rack{background:var(--rack); border:1px solid var(--rack-line); border-radius:10px; padding:14px; color:var(--rack-ink)}
+.unit{display:grid; grid-template-columns:14px 1fr auto; gap:14px; align-items:center; padding:16px 14px; border:1px solid var(--rack-line); border-radius:4px; background:rgba(255,255,255,.03)}
+.unit + .unit{margin-top:8px}
+.led{width:10px; height:10px; border-radius:50%; background:var(--led); box-shadow:0 0 8px var(--led)}
+.unit .what{font-size:.92rem; color:var(--rack-muted); line-height:1.35}
+.unit .num{font-size:1.9rem; font-weight:600; letter-spacing:-.02em; font-variant-numeric:tabular-nums}
+
+.portrait{display:block; width:132px; height:165px; object-fit:cover; object-position:50% 20%; border-radius:10px; border:1px solid var(--line); margin-bottom:22px}
+.about-photo{float:right; width:200px; height:250px; object-fit:cover; object-position:50% 20%; border-radius:10px; border:1px solid var(--line); margin:0 0 16px 28px}
+.cred li{margin-bottom:16px}
+.cred small{display:block; color:var(--muted); font-size:.9rem}
+.cred code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:.88rem; word-break:break-all}
+/* Inner pages */
+.page-body{padding:56px 0 64px}
+.row{display:grid; grid-template-columns:220px 1fr; gap:32px; padding:22px 0; border-top:1px solid var(--line)}
+.row:last-child{border-bottom:1px solid var(--line)}
+.row h3{font-size:1rem; font-weight:600; margin:0}
+.row .when{color:var(--muted); font-size:.9rem; margin-top:2px}
+ul.list{margin:0; padding-left:1.1em}
+ul.list li{margin:0 0 8px; max-width:72ch}
+ul.list li:last-child{margin-bottom:0}
+dl{margin:0} dd{margin:0; max-width:72ch}
+.tags{display:flex; flex-wrap:wrap; gap:8px}
+.tags span{border:1px solid var(--line); background:var(--surface); border-radius:999px; padding:4px 12px; font-size:.9rem}
+.prose p{max-width:64ch; margin-bottom:16px}
+.facts{margin-top:32px}
+.job{margin-bottom:14px}
+.job span{color:var(--muted)}
+.contact-list{display:grid; gap:12px; max-width:520px}
+.contact-list a{display:block; padding:16px 18px; border:1px solid var(--line); background:var(--surface); border-radius:8px; text-decoration:none; color:var(--ink)}
+.contact-list small{display:block; color:var(--muted)}
+footer{border-top:1px solid var(--line); padding:20px 0 28px; color:var(--muted); font-size:.9rem}
+
+@media (max-width:800px){
+  .hero{grid-template-columns:1fr; gap:32px; padding-top:40px}
+  .row{grid-template-columns:1fr; gap:8px}
+  .page-body{padding-top:40px}
+  .about-photo{float:none; margin:0 0 20px}
+}
+@media print{
+  :root{--bg:#fff; --surface:#fff; --ink:#000; --muted:#333; --line:#bbb}
+  .top,footer,.actions{display:none}
+  body{font-size:12px}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#home">Shivprasad Shinde</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#cv">CV</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- HOME -->
+  <div data-view="home" data-title="Home">
+    <div class="hero">
+      <div>
+        <img class="portrait" src="images/photo.jpg" alt="Portrait of Shivprasad Shinde" width="132" height="165">
+        <h1>Shivprasad Shinde</h1>
+        <p class="role">Windows Server &amp; VMware Administrator</p>
+        <p class="lede">I keep enterprise servers patched, available and recoverable. Based in Sangamner, Maharashtra, working with Tata Consultancy Services in Mumbai since May 2024.</p>
+        <div class="actions">
+          <a class="btn primary" href="#cv">Read my CV</a>
+          <a class="btn ghost" href="Shivprasad_Shinde_CV.pdf" download="Shivprasad_Shinde_CV.pdf">Download CV</a>
+          <a class="btn ghost" href="#contact">Contact me</a>
+        </div>
+      </div>
+      <div class="rack" role="list" aria-label="Results at a glance">
+        <div class="unit" role="listitem"><span class="led" aria-hidden="true"></span><span class="what">Windows servers patched through Tanium</span><span class="num">200+</span></div>
+        <div class="unit" role="listitem"><span class="led" aria-hidden="true"></span><span class="what">ESXi hosts monitored and managed</span><span class="num">25+</span></div>
+        <div class="unit" role="listitem"><span class="led" aria-hidden="true"></span><span class="what">Servers upgraded to Windows Server 2025</span><span class="num">40+</span></div>
+        <div class="unit" role="listitem"><span class="led" aria-hidden="true"></span><span class="what">Windows and SQL Server vulnerabilities fixed</span><span class="num">100+</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <div data-view="about" data-title="About" class="page-body" hidden>
+    <img class="about-photo" src="images/photo.jpg" alt="Portrait of Shivprasad Shinde" width="200" height="250">
+    <h2 class="page">About me</h2>
+    <p class="intro">A Windows Server and VMware administrator who likes work that keeps systems quietly reliable.</p>
+    <div class="prose">
+      <p>I work at Tata Consultancy Services in Mumbai, where I look after Windows Server and VMware environments. My days cover patching, vulnerability fixes, server builds and upgrades, VMware clusters, backup and recovery checks, and troubleshooting when something breaks.</p>
+      <p>I studied Computer Engineering at Samarth College of Engineering in Pune and joined TCS in May 2024. I was selected for the Xceed Program and named Best Performer on the Wintel Team.</p>
+      <p>I also automate repetitive reporting, such as VMware inventory and vCenter health reports, and I hold Microsoft Azure Fundamentals, Azure Data Fundamentals and AWS Cloud Practitioner certifications.</p>
+      <p>I am now looking for a Windows Server, VMware or Azure administrator role.</p>
+    </div>
+    <div class="actions facts">
+      <a class="btn primary" href="#cv">See my CV</a>
+      <a class="btn ghost" href="Shivprasad_Shinde_CV.pdf" download="Shivprasad_Shinde_CV.pdf">Download CV</a>
+      <a class="btn ghost" href="#contact">Get in touch</a>
+    </div>
+  </div>
+
+  <!-- CV -->
+  <div data-view="cv" data-title="CV" class="page-body" hidden>
+    <h2 class="page">Curriculum vitae</h2>
+    <p class="intro">Windows Server and VMware administrator with 2+ years of experience in enterprise environments. </p>
+    <div class="actions" style="margin-bottom:8px"><a class="btn primary" href="Shivprasad_Shinde_CV.pdf" download="Shivprasad_Shinde_CV.pdf">Download CV (PDF)</a></div>
+
+    <h2 class="sub">Experience</h2>
+    <p class="job"><strong>Windows Server &amp; VMware Administrator</strong> <span>– Tata Consultancy Services, Mumbai, May 2024 to present</span></p>
+    <div class="row">
+      <div><h3>Server administration</h3></div>
+      <ul class="list">
+        <li>Diagnose and resolve boot failures, driver conflicts, service crashes and performance bottlenecks through root-cause analysis.</li>
+        <li>Build and configure physical and virtual Windows servers end to end: OS installation, networking, domain join and baseline hardening.</li>
+        <li>Upgraded 40+ servers in place from Windows Server 2012 R2, 2016 and 2019 to 2025, reducing downtime by 25%, and commissioned 20+ new servers while retiring end-of-life systems.</li>
+      </ul>
+    </div>
+    <div class="row">
+      <div><h3>Patching and vulnerabilities</h3></div>
+      <ul class="list">
+        <li>Run monthly patching for Windows Server 2022 and 2025, and automated deployment to 200+ servers with Tanium, cutting manual effort by 40%.</li>
+        <li>Remediated 100+ Windows OS and SQL Server vulnerabilities from Qualys scan reports, reducing critical vulnerabilities by 40%.</li>
+        <li>Track patch compliance and closure SLAs with application teams inside agreed maintenance windows.</li>
+      </ul>
+    </div>
+    <div class="row">
+      <div><h3>Active Directory, files and SQL Server</h3></div>
+      <ul class="list">
+        <li>Administer Active Directory accounts, groups, OUs and Group Policy.</li>
+        <li>Set FSRM quotas and file screening for 200+ user directories, reducing unauthorized file storage incidents by 30%.</li>
+        <li>Installed, patched and secured 50+ SQL Server databases, with backup and recovery plans and tuning that cut query time by 25%.</li>
+      </ul>
+    </div>
+    <div class="row">
+      <div><h3>VMware, backup and recovery</h3></div>
+      <ul class="list">
+        <li>Administer vSphere and ESXi clusters with HA and DRS, using vMotion and snapshots for maintenance and change windows.</li>
+        <li>Validate backup jobs and retention, run recovery tests and join DR drills to meet RPO and RTO targets.</li>
+        <li>Monitor with Datadog and SolarWinds, and troubleshoot hardware remotely through Dell iDRAC and HPE iLO.</li>
+      </ul>
+    </div>
+
+    <h2 class="sub">Skills</h2>
+    <dl>
+      <div class="row"><dt><h3>Windows Server</h3></dt><dd>2012 R2, 2016, 2019, 2022 and 2025: installation, configuration, troubleshooting, in-place upgrades, Active Directory, Group Policy, FSRM, WSUS.</dd></div>
+      <div class="row"><dt><h3>Cloud and data</h3></dt><dd class="tags"><span>Microsoft Azure</span><span>Azure Databricks</span><span>AWS</span></dd></div>
+      <div class="row"><dt><h3>Virtualization</h3></dt><dd class="tags"><span>vSphere</span><span>ESXi</span><span>vCenter</span><span>HA and DRS</span><span>vMotion</span><span>vROps</span></dd></div>
+      <div class="row"><dt><h3>Patching and security</h3></dt><dd class="tags"><span>Tanium</span><span>Qualys</span><span>WSUS</span><span>CrowdStrike</span></dd></div>
+      <div class="row"><dt><h3>Monitoring and hardware</h3></dt><dd class="tags"><span>Datadog</span><span>SolarWinds</span><span>SNMP traps</span><span>Dell iDRAC</span><span>HPE iLO</span></dd></div>
+      <div class="row"><dt><h3>Databases and scripting</h3></dt><dd class="tags"><span>SQL Server 2014 to 2022</span><span>PowerShell</span><span>Python</span><span>SQL</span><span>Git</span></dd></div>
+    </dl>
+
+    <h2 class="sub">Education and certifications</h2>
+    <div class="row">
+      <div><h3>Education</h3><p class="when">Aug 2020 to May 2023</p></div>
+      <p>Bachelor of Engineering in Computer Engineering, Samarth College of Engineering, Pune.</p>
+    </div>
+    <div class="row">
+      <div><h3>Certifications</h3></div>
+      <ul class="list cred">
+        <li>Microsoft Certified: Azure Fundamentals (AZ-900)
+          <small>Credential ID <code>4BEB26B5C0CDAE9E</code> · <a href="https://learn.microsoft.com/api/credentials/share/en-us/ShivprasadShinde/4BEB26B5C0CDAE9E?sharingId=2B2B97CCC7DDAE57" target="_blank" rel="noopener">Verify on Microsoft Learn</a></small></li>
+        <li>Microsoft Certified: Azure Data Fundamentals (DP-900)
+          <small>Credential ID <code>C3990F546B3DA0C6</code> · <a href="https://learn.microsoft.com/api/credentials/share/en-us/ShivprasadShinde/C3990F546B3DA0C6?sharingId=2B2B97CCC7DDAE57" target="_blank" rel="noopener">Verify on Microsoft Learn</a></small></li>
+        <li>AWS Certified Cloud Practitioner
+          <small>Validation number <code>cd672c5fb569458c80627b7fff2100f0</code> · <a href="https://aws.amazon.com/verification" target="_blank" rel="noopener">Verify on AWS</a></small></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- PROJECTS -->
+  <div data-view="projects" data-title="Projects" class="page-body" hidden>
+    <h2 class="page">Projects</h2>
+    <p class="intro">Two automation projects that turned manual VMware reporting into scheduled, readable reports.</p>
+    <div class="row">
+      <div><h3>RVTools reporting automation</h3></div>
+      <p>Automated VMware data extraction through RVTools, cutting manual reporting effort by 80%. Delivered weekly inventory and compliance reports for 200+ virtual machines, covering clusters, hosts, datastores and snapshot age.</p>
+    </div>
+    <div class="row">
+      <div><h3>vCenter health reports</h3></div>
+      <p>Automated health reporting for 25+ ESXi hosts, covering HA and DRS status, resource use and hardware alerts. Built dashboards that track disk, memory and CPU thresholds so at-risk hosts and VMs show up sooner.</p>
+    </div>
+  </div>
+
+  <!-- CONTACT -->
+  <div data-view="contact" data-title="Contact" class="page-body" hidden>
+    <h2 class="page">Contact</h2>
+    <p class="intro">I am looking for a Windows Server, VMware or Azure administrator role. Send me a message and I will reply.</p>
+    <div class="contact-list">
+      <a href="mailto:shindeshiva221@gmail.com"><small>Email</small>shindeshiva221@gmail.com</a>
+      <a href="https://linkedin.com/in/Shivprasad" target="_blank" rel="noopener"><small>LinkedIn</small>linkedin.com/in/Shivprasad</a>
+    </div>
+  </div>
+
+</main>
+
+<footer><div class="wrap">Shivprasad Shinde, Sangamner, Maharashtra, India</div></footer>
+
+<script>
+(function () {
+  var views = Array.prototype.slice.call(document.querySelectorAll('[data-view]'));
+  var links = Array.prototype.slice.call(document.querySelectorAll('nav a'));
+  function show() {
+    var id = location.hash.replace('#', '');
+    if (!views.some(function (v) { return v.getAttribute('data-view') === id; })) id = 'home';
+    var title = '';
+    views.forEach(function (v) {
+      var on = v.getAttribute('data-view') === id;
+      v.hidden = !on;
+      if (on) title = v.getAttribute('data-title');
+    });
+    links.forEach(function (a) {
+      if (a.getAttribute('href') === '#' + id) a.setAttribute('aria-current', 'page');
+      else a.removeAttribute('aria-current');
+    });
+    document.title = (title === 'Home' ? '' : title + ' – ') + 'Shivprasad Shinde';
+    window.scrollTo(0, 0);
+  }
+  window.addEventListener('hashchange', show);
+  show();
+})();
+</script>
+
+
+</body>
+</html>
